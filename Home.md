@@ -1,5 +1,3 @@
-###- A lightweight framework for building Shopify themes
-
 [View on Github](https://github.com/Elkfox/Concrete/)
 
 [View Demo Store](https://concrete-theme.myshopify.com/)
