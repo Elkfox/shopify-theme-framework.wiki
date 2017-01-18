@@ -1,8 +1,9 @@
 ## Concrete
 Concrete Shopify Theme Framework - A lightweight framework for building Shopify themes
 
-View on Github
-View Demo Store
+[View on Github](https://github.com/Elkfox/Concrete/)
+
+[View Demo Store](https://concrete-theme.myshopify.com/)
 
 #### Who is Concrete for?
 Concrete is lightweight, minimal, front-end framework which makes building Shopify themes quick and easy. It can be used by theme creators of any skill level. However we recommend, if you are a complete newbie that you try out Timber first.
