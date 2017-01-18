@@ -1,5 +1,4 @@
-## Concrete
-Concrete Shopify Theme Framework - A lightweight framework for building Shopify themes
+###- A lightweight framework for building Shopify themes
 
 [View on Github](https://github.com/Elkfox/Concrete/)
 
