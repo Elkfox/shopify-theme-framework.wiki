@@ -12,7 +12,7 @@ If you don't wish to have any margin or padding on your section, don't give it a
 
  **Container** 
 
-The `container` class is used to stop elements from touching the edges of the window. The `container` class has a maximum width which is set by the `$l` [breakpoint variable](https://www.notion.so/Concrete-444ab21f22e549b9b8d06a6b843d498d#d21d4d91bf5a45ab97e7a814dd1168bd) . If you do not wish to be constrained to this width you can add the `full` class the full class does still apply the `$gutter` as a margin so will not touch the window edges. If you want your element to touch the window edges check out the [Full Width](https://www.notion.so/Concrete-444ab21f22e549b9b8d06a6b843d498d#5d11c7fa52a848218c84d278553dce8a) example.
+The `container` class is used to stop elements from touching the edges of the window. The `container` class has a maximum width which is set by the `$l` breakpoint variable. If you do not wish to be constrained to this width you can add the `full` class the full class does still apply the `$gutter` as a margin so will not touch the window edges. If you want your element to touch the window edges check out the Full Width example.
 
 	<!-- This element is full width and will touch the screen edges -->
 	<div></div>
@@ -64,7 +64,7 @@ The `column` class does not _need_ to be nested within a `row` . However rows co
 
 Once you have defined a `column` you can set how many columns wide you want it for which breakpoint.
 
-By default Concrete is a twelve column layout. This is easily modified. You can find out how in the [Styles](https://www.notion.so/Concrete-444ab21f22e549b9b8d06a6b843d498d#694edc7efaae4af6872abe7320bbbe7e) section.
+By default Concrete is a twelve column layout. This is easily modified. You can find out how on the styles page.
 
 	<div class="container">
 		<div class="row">
@@ -76,7 +76,7 @@ By default Concrete is a twelve column layout. This is easily modified. You can 
 	 </div>
 	</div>
 
-By default Concrete is actually desktop first, however many people prefer to work mobile first: Concrete is easily adapted to do this. You can find out how in the [Styles](https://www.notion.so/Concrete-444ab21f22e549b9b8d06a6b843d498d#694edc7efaae4af6872abe7320bbbe7e) section.
+By default Concrete is actually desktop first, however many people prefer to work mobile first: Concrete is easily adapted to do this. You can find out how on the styles page.
 
 	<!-- by default concrete is desktop first -->
 	<div class="container">
