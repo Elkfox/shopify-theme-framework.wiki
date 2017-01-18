@@ -46,33 +46,33 @@ By default the row class has a bottom margin equal to `$gutter` , you will find 
 
  **Column** 
 
-The `col` class does not _need_ to be nested within a `row` . However rows counteract column padding with negative margins.
+The `column` class does not _need_ to be nested within a `row` . However rows counteract column padding with negative margins.
 
 	<!-- These columns are not using row they will be indented by $gutter -->
 	<div class="container">
-	 <div class="col"></div>
-	 <div class="col"></div>
+	 <div class="column"></div>
+	 <div class="column"></div>
 	</div>
 	
 	<!-- These columns are using row they will fill the width of the container -->
 	<div class="container">
 	 <div class="row">
-	 <div class="col"></div>
-	 <div class="col"></div>
+	 <div class="column"></div>
+	 <div class="column"></div>
 	 </div>
 	</div>
 
-Once you have defined a `col` you can set how many columns wide you want it for which breakpoint.
+Once you have defined a `column` you can set how many columns wide you want it for which breakpoint.
 
 By default Concrete is a twelve column layout. This is easily modified. You can find out how in the [Styles](https://www.notion.so/Concrete-444ab21f22e549b9b8d06a6b843d498d#694edc7efaae4af6872abe7320bbbe7e) section.
 
 	<div class="container">
 		<div class="row">
 	 <!-- 4 on large, 2 on medium, 1 on small -->
-	 <div class="col l3 m6 s12"></div>
-	 <div class="col l3 m6 s12"></div>
-	 <div class="col l3 m6 s12"></div>
-	 <div class="col l3 m6 s12"></div>
+	 <div class="column l3 m6 s12"></div>
+	 <div class="column l3 m6 s12"></div>
+	 <div class="column l3 m6 s12"></div>
+	 <div class="column l3 m6 s12"></div>
 	 </div>
 	</div>
 
@@ -82,19 +82,19 @@ By default Concrete is actually desktop first, however many people prefer to wor
 	<div class="container">
 		<div class="row">
 	 <!-- 4 on large, 4 on medium, 4 on small -->
-	 <div class="col l3"></div>
-	 <div class="col l3"></div>
-	 <div class="col l3"></div>
-	 <div class="col l3"></div>
+	 <div class="column l3"></div>
+	 <div class="column l3"></div>
+	 <div class="column l3"></div>
+	 <div class="column l3"></div>
 	 </div>
 	</div>
 	
 	<div class="container">
 		<div class="row">
 	 <!-- 1 on large, 1 on medium, 4 on small -->
-	 <div class="col s3"></div>
-	 <div class="col s3"></div>
-	 <div class="col s3"></div>
-	 <div class="col s3"></div>
+	 <div class="column s3"></div>
+	 <div class="column s3"></div>
+	 <div class="column s3"></div>
+	 <div class="column s3"></div>
 	 </div>
 	</div>
