@@ -11,7 +11,12 @@ Keep class names as verbose as possible and avoid abbreviations or acronyms.
     col = column
     cta = announcement
 
-Liquid variables should be with multiple words should be separated by an underscore
+ids and classes that are assign for styling with multiple words should be separated by hyphens, whereas if they are a javascript selector they should use camelCase
+
+     <div class="a-class-with-styles aClassWithScripts"></div>
+     <div id="an-id-with-styles"></div><div id="anIdWithScripts"></div>
+
+Liquid variables with multiple words should be separated by an underscore
 
     {% assign submit_text = true %}
 
@@ -24,3 +29,4 @@ Sections that are intended to be statically included on a specific page should b
     sections/article-sidebar.liquid <!-- Included on templates/article.liquid --> 
     sections/blog-news-sidebar.liquid <!-- Included on templates/blog.news.liquid -->
     sections/page-about-staff.liquid <!-- Included on templates/page.about.liquid -->
+
