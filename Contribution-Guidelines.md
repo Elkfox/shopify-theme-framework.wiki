@@ -1,20 +1,24 @@
+### General
 Schema labels, default titles, section names should be sentence case.
 
+### HTML
 Always comment the file directory at the top of included files followed  by an empty line.
 
     <!-- sections/contact-form.liquid -->
      
     <span>Your code goes here<span>
 
+ids and classes that are assign for styling with multiple words should be separated by hyphens, whereas if they are a javascript selector they should use camelCase
+
+     <div class="a-class-with-styles aClassWithScripts"></div>
+     <div id="an-id-with-styles"></div><div id="anIdWithScripts"></div>
+
+### Liquid 
 Keep class names as verbose as possible and avoid abbreviations or acronyms.
 
     col = column
     cta = announcement
 
-ids and classes that are assign for styling with multiple words should be separated by hyphens, whereas if they are a javascript selector they should use camelCase
-
-     <div class="a-class-with-styles aClassWithScripts"></div>
-     <div id="an-id-with-styles"></div><div id="anIdWithScripts"></div>
 
 Liquid variables with multiple words should be separated by an underscore
 
