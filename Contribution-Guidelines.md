@@ -1,4 +1,6 @@
 ### General
+Indentation, two spaces.
+
 Schema labels, default titles, section names should be sentence case.
 
 Keep class names as verbose as possible and avoid abbreviations or acronyms.
@@ -51,3 +53,8 @@ ids and classes that are assigned for Javascript with multiple words should use 
 
      <div class="aClassWithScripts"></div>
      <div id="anIdWithScripts"></div>
+
+Javascript / Jquery does not need semi-colons.
+    
+      $(selector).addClass('class')
+
