@@ -67,7 +67,7 @@ Once you have defined a `column` you can set how many columns wide you want it f
 By default Concrete is a twelve column layout. This is easily modified. You can find out how on the styles page.
 
 	<div class="container">
-	    <div class="row">
+	  <div class="row">
 	    <!-- 4 on large, 2 on medium, 1 on small -->
 	    <div class="column l3 m6 s12"></div>
 	    <div class="column l3 m6 s12"></div>
@@ -80,7 +80,7 @@ By default Concrete is actually desktop first, however many people prefer to wor
 
 	<!-- by default concrete is desktop first -->
 	<div class="container">
-	    <div class="row">
+	  <div class="row">
 	    <!-- 4 on large, 4 on medium, 4 on small -->
 	    <div class="column l3"></div>
 	    <div class="column l3"></div>
